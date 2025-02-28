@@ -28,7 +28,7 @@ Eficiencia: O(n²) (cuadrática).
 
 Complejidad espacial
 
-O(1) (constante), porque el algoritmo solo usa unas pocas variables adicionales y ordena la lista en su lugar.
+1. (constante), porque el algoritmo solo usa unas pocas variables adicionales y ordena la lista en su lugar.
 
 ***
 
